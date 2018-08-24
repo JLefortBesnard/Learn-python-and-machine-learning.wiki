@@ -1,4 +1,29 @@
-# Free python online classes:
+# MACHINE LEARNING
+
+## Videos about statistical learning and prerequisite:
+
+* Nando de freitas
+[Deep learning](https://www.youtube.com/watch?v=PlhFWT7vAEw)
+[Machine learning](https://www.youtube.com/watch?v=4vGiHC35j9s)
+
+* Yoshua Bengio
+[Representation learning](https://www.youtube.com/watch?v=O6itYc2nnnM)
+
+* W Gilbert Strang
+[Linear algebra](https://www.youtube.com/watch?v=ZK3O402wf1c)
+
+## Awesome related articles with PDF online:
+* "Statistical modeling: The two cultures" [Breiman](https://projecteuclid.org/download/pdf_1/euclid.ss/1009213726)
+* "A few useful things to know about machine learning" [Domingos](https://dl.acm.org/citation.cfm?id=2347755)
+* "Statistical data analysis in the computer age" [Efron, Tibshirani](http://science.sciencemag.org/content/253/5018/390)
+* "Machine learning: Trends, perspectives, and prospects" [Jordan, Mitchell](http://science.sciencemag.org/content/349/6245/255)
+* "Element of statistical learning" [Hastie et al](https://web.stanford.edu/~hastie/ElemStatLearn/) 
+* "Introduction to statistical learning" [James et al](https://link.springer.com/book/10.1007%2F978-1-4614-7138-7)
+
+
+
+# PYTHON
+## Free python online classes:
 * https://external.codecademy.com/learn/python
 * http://learnpythonthehardway.org/
 * https://github.com/jrjohansson/scientific-python-lectures
@@ -13,7 +38,7 @@ of programming languages:
 
 * http://developeronline.blogspot.de/2009/04/if-philosophers-were-programmers.html
 
-# Install the prerequisite (Anaconda package, Atom)
+## Install the prerequisite (Anaconda package, Atom)
 1. Ask the internet " anaconda package download "
 2. Click on this one: https://www.continuum.io/downloads
 3. Select if you're using MAC, Windows or Linux
@@ -26,15 +51,15 @@ activate an interpreter (a language) (here => python 3) to "talk" to the machine
 * About Atom: Atom is basically a text editor. We use it to write and save scripts, that's it. But atom is quite awesome for several reasons: i) there are several great add ons. For example, one is called flake8 and automatically
 corrects your script to make it well written, ii) it makes the script really easy to read thanks to its color syntax and iii) a lot of short cuts and options make the process of writting scripts easier.
 
-# Manipulate data with Python with Numpy
+## Manipulate data with Python with Numpy
 * https://www.youtube.com/watch?v=fXhzQRO5YCA
 * https://engineering.ucsb.edu/~shell/che210d/numpy.pdf
 
-# Working with fMRI/MRI data
+## Working with fMRI/MRI data
 * https://nilearn.github.io/auto_examples/index.html
 Just go through the examples, you can also copy-paste the scripts into your terminal once you've installed Python and then modify slightly each of them to understand what it does.
 
-# Machine learning with Python
+## Machine learning with Python
 * http://scikit-learn.org/stable/index.html
 Same here, click on the algorithm you're interested in and read the example script.
 
