@@ -62,8 +62,8 @@ Same here, click on the algorithm you're interested in and read the example scri
 ### R versus python
 * https://blog.dominodatalab.com/video-huge-debate-r-vs-python-data-science/
 
-### Great other links about machine learning in Python
-* Chris Albon [website](https://chrisalbon.com/)
+### Great other link about machine learning in Python
+* Chris Albon [website](https://chrisalbon.com/).
 Everything you need to know in Python from preprocessing to deep learning. Scroll down the home page, it's great.
 
 
