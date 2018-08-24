@@ -96,5 +96,5 @@ Everything you need to know in Python from preprocessing to deep learning. Scrol
 
 ## Other interesting links:
 * Machine Learning [Flash Cards](https://machinelearningflashcards.com/)
-* A bunch of machine learning related [Cheat Sheet](https://www.datasciencecentral.com/page/search?q=cheat+sheets)
+* A bunch of machine learning related [Cheat Sheets](https://www.datasciencecentral.com/page/search?q=cheat+sheets)
 
