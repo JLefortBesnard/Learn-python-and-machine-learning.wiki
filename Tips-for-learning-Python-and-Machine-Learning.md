@@ -6,8 +6,7 @@
 4. Click on *download Python 3.6* (not 2.7, this version will soon be obsolete)
 
 ### What did you just do? 
-* **About Python 3**: to directly "talk" to your computer, you use the terminal. Then, you
-activate an interpreter (a language) (here => python 3) to "talk" to the machine. I suggest you use [ipython3](https://ipython.org/) (included in the Anaconda package). The i stands for "interactive" python. It makes everything more simple. FYI Python was not named after the snake but after the Monty Python :-)
+* **About Python 3**: It's an interpreter (a language). It allows you to "talk" to your machine from the terminal. I suggest you use [ipython3](https://ipython.org/) (included in the Anaconda package). The i stands for "interactive" python. It makes everything more simple. FYI Python was not named after the snake but after the Monty Python :-)
 * **About Anaconda**: It is a package including Python 3, ipython and many other useful modules. It also allows to create environments (end of this [video](https://www.youtube.com/watch?v=YJC6ldI3hWk)). In sum, an environment puts everything at the same place in your computer which avoids errors. 
 * **About Atom**: Atom is basically a text editor. We use it to write and save scripts, that's it. But atom is quite awesome for several reasons: i) there are several great add ons. For example, one is called flake8 and automatically
 corrects your script to make it well written according to the [pep8 standard](https://www.python.org/dev/peps/pep-0008/), ii) it makes the script really easy to read thanks to its color syntax and iii) a lot of short cuts and options make the process of writting scripts easier.
