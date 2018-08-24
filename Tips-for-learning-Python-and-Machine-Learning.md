@@ -20,7 +20,9 @@
 * "Element of statistical learning" [Hastie et al](https://web.stanford.edu/~hastie/ElemStatLearn/) 
 * "Introduction to statistical learning" [James et al](https://link.springer.com/book/10.1007%2F978-1-4614-7138-7)
 
-
+## Great other links about machine learning in Python
+* Chris Albon [website](https://chrisalbon.com/)
+Everything you need to know in Python from preprocessing to deep learning. Scroll down the home page, it's great.
 
 # PYTHON
 ## Free python online classes:
@@ -31,6 +33,8 @@
 * http://www.pythonchallenge.com/
 * https://developers.google.com/edu/python/?hl=de-DE&csw=1
 * https://github.com/jrjohansson/scientific-python-lectures
+* http://www.grappa.univ-lille3.fr/~coulom/Python/intro.html
+* https://wiki.python.org/moin/BeginnersGuide/NonProgrammers
 
 
 As a fun read that explains where Python is situated in the landscape
@@ -60,7 +64,17 @@ corrects your script to make it well written, ii) it makes the script really eas
 Just go through the examples, you can also copy-paste the scripts into your terminal once you've installed Python and then modify slightly each of them to understand what it does.
 
 ## Machine learning with Python
+Same here, click on the algorithm you're interested in and read the example script:
 * http://scikit-learn.org/stable/index.html
-Same here, click on the algorithm you're interested in and read the example script.
+* http://pandas.pydata.org/pandas-docs/stable/10min.html
+
+## Plotting
+* http://pythonplot.com/#bar-counts
+* https://seaborn.pydata.org/
+* https://altair-viz.github.io/
+* https://matplotlib.org/
+
+## R versus python
+* https://blog.dominodatalab.com/video-huge-debate-r-vs-python-data-science/
 
 Remember: *Programming is a practical skill that is better learned by *doing* rather than *studying*, much like learning foreign languages"*
