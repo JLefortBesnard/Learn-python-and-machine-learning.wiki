@@ -75,6 +75,9 @@ Everything you need to know in Python from preprocessing to deep learning. Scrol
 * W Gilbert Strang
 [Linear algebra](https://www.youtube.com/watch?v=ZK3O402wf1c)
 
+* Andrew NG
+[Machine Learning](https://www.coursera.org/learn/machine-learning)
+
 ## Awesome related articles with PDF online:
 * "Statistical modeling: The two cultures" [Breiman](https://projecteuclid.org/download/pdf_1/euclid.ss/1009213726)
 * "A few useful things to know about machine learning" [Domingos](https://dl.acm.org/citation.cfm?id=2347755)
