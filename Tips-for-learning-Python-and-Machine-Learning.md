@@ -61,10 +61,10 @@ Same here, click on the algorithm you're interested in and read the example scri
 ### R versus python
 * https://blog.dominodatalab.com/video-huge-debate-r-vs-python-data-science/
 
-### Great other link about machine learning in Python
+### Great other links about Python
 * Chris Albon [website](https://chrisalbon.com/).
 Everything you need to know in Python from preprocessing to deep learning. Scroll down the home page, it's great.
-
+* [realpython](https://realpython.com/) where you can even subscribe to free email series about Python tricks!
 
 **Reminder:** *Programming is a practical skill that is better learned by *doing* rather than *studying*, much like learning foreign languages*
 
