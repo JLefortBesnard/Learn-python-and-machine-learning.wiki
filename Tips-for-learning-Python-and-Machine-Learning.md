@@ -51,7 +51,6 @@ Just go through the examples, you can also copy-paste the scripts into your term
 Same here, click on the algorithm you're interested in and read the example script:
 * http://scikit-learn.org/stable/index.html
 
-
 ### Plotting
 * http://pythonplot.com/#bar-counts
 * https://seaborn.pydata.org/
@@ -65,6 +64,7 @@ Same here, click on the algorithm you're interested in and read the example scri
 * Chris Albon [website](https://chrisalbon.com/).
 Everything you need to know in Python from preprocessing to deep learning. Scroll down the home page, it's great.
 * [realpython](https://realpython.com/) where you can even subscribe to free email series about Python tricks!
+* Siraj Raval [Youtube videos](https://www.youtube.com/channel/UCWN3xxRkmTPmbKwht9FuE5A). This guy even made rap songs on machine learning!
 
 **Reminder:** *Programming is a practical skill that is better learned by *doing* rather than *studying*, much like learning foreign languages*
 
