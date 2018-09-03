@@ -97,3 +97,16 @@ Everything you need to know in Python from preprocessing to deep learning. Scrol
 * Machine Learning [Flash Cards](https://machinelearningflashcards.com/)
 * A bunch of machine learning related [Cheat Sheets](https://www.datasciencecentral.com/page/search?q=cheat+sheets)
 * A [list](https://www.bigdatanews.datasciencecentral.com/profiles/blogs/80-best-data-science-books-that-are-worthy-reading) of machine learning books worth reading
+
+# HOW MUCH DO I NEED TO KNOW
+It's never easy to start and to understand how far you should go on an online class. Here is a list of the key concepts related to python and machine learning that you should at least have a gross idea if you want to do research in neuroscience. It takes about a year to get a good overview of these stuff.
+
+## Python-related
+* Terminology: Python object, Python integer and float, Python list, Python tuple, Python class, Python function, Python dictionary, Python variable, lambda, Numpy array, Numpy nan, Pandas DataFrame, booleans (if, elif, else, etc..), loop (for while), print function, grouping, merging, cleaning datasets, magic command, error, debugging, Pep8, timing code, concatenate, index, feature engineering,  shape, length, UFuncs, method, module, slice, type, data type and structure.
+* Libraries or tools name and usage: Pandas, Numpy, Sklearn, Nilearn, matplotlib, seaborn, scipy, torch, tensorflow, iPython, Python function parameter, Jupyter, Atom, Sublime, Git, GitHub, pip, anaconda package.
+
+## Machine Learning-related
+* Statistical cultures: Bayesian, machine learning, classical statistics
+* Terminology: model, fitting, gradient descent, cost function, overfitting, underfitting, variance, bias, accuracy, cross validation (leave one out, k-fold, nested, etc...), prediction accuracy, prediction, estimation, training-test-validation set, residual sum of squares, inference, model interpretability, coefficients/weights/betas, regularization, shrinkage methods, sparsity, learning, feature selection, feature extraction, input, output, dimension reduction, tuning parameter, high dimensional data, curse of dimensionality, parameter, hyperparameter, smoothing parameter, data type and structure (qualitative, quantitative, scalar, vector, matrix, tensor, etc...), classifier, Kernel, polynomial, constraint, assumption, underlying assumption, ground truth, bagging, boosting, bootstrapping, ensemble learning, joint distribution, computational power, degree of freedom, VC dimension, Gaussian, probability, maximum likelihood estimation, best model, training a model, learning curve, model complexity, algorithms, generalization, Occam's Razor.
+* ML model types: tree-based, regression, classification, clustering, dimension reduction, linear/non-linear models, manifold learning, type of learning: supervised/unsupervised/semi-supervised/reinforcement.   
+* Most famous models names + how they work and advantages/disadvantages: Kmeans, k-nearest neighbors, linear and logistic regression, Ridge and Lasso, neural network (perceptron, deep neural network: feedforward and recurrent), PCA, ICA, polynomial regression, random forest, SVM.
