@@ -23,7 +23,8 @@ corrects your script to make it well written according to the [pep8 standard](ht
 * https://github.com/jrjohansson/scientific-python-lectures
 * http://www.grappa.univ-lille3.fr/~coulom/Python/intro.html
 * https://wiki.python.org/moin/BeginnersGuide/NonProgrammers
-
+* https://scipy-lectures.org/
+* [there](https://github.com/JLefortBesnard/PythonClass), you can find the files I created to give a workshop on Python, it might be useful for complete beginners
 
 As a fun read that explains where Python is situated in the landscape
 of programming languages:
@@ -112,4 +113,3 @@ It's never easy to start and to understand how far you should go on an online cl
 * Most famous models names + how they work and advantages/disadvantages: Kmeans, k-nearest neighbors, linear and logistic regression, Ridge and Lasso, neural network (perceptron, deep neural network: feedforward and recurrent), PCA, ICA, polynomial regression, random forest, SVM.
 
 
-Finally, [there](https://github.com/JLefortBesnard/PythonClass), you can find the files I created to give a workshop on Python, it might be useful for complete beginners
